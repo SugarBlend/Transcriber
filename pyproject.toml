@@ -1,7 +1,7 @@
 [project]
 name = "transcriber"
 version = "0.1.0"
-description = "Trascription service"
+description = "Transcription service"
 authors = []
 readme = "README.md"
 requires-python = "==3.10.9"
@@ -9,7 +9,7 @@ dependencies = [
     "torch==2.5.1",
     "torchvision==0.20.1",
     "torchaudio==2.5.1",
-    "transformers",
+    "transformers==4.53.1",
     "nuitka==2.7.6",
     "accelerate==0.26.0",
     "soundfile==0.13.1",
@@ -17,23 +17,26 @@ dependencies = [
     "python-docx==1.2.0",
     "ffmpeg-python==0.2.0",
     "tensorrt==10.12.0.36",
-    "deploy-and-serve",
     "hf_xet==1.1.5",
-    "huggingface_hub[hf_xet]==0.33.2"
+    "huggingface_hub[hf_xet]==0.33.2",
+    "pydantic==2.11.7",
+    "pydantic_settings==2.10.1",
+    "onnxruntime-gpu==1.22.0",
+    "optimum==1.27.0",
+    "onnx==1.19.0",
+    "onnxslim==0.1.65"
 ]
 
 [tool.uv.sources]
 torch = [
-  { index = "pytorch-cu121"},
+  { index = "pytorch-cu121" },
 ]
 torchvision = [
-  { index = "pytorch-cu121"},
+  { index = "pytorch-cu121" },
 ]
 torchaudio = [
-  { index = "pytorch-cu121"},
+  { index = "pytorch-cu121" },
 ]
-
-deploy-and-serve = { git = "https://github.com/SugarBlend/-DeployAndServe.git", branch = "main" }
 
 [[tool.uv.index]]
 name = "pytorch-cu121"
